@@ -1,0 +1,22 @@
+<html lang="pl">
+    <head>
+        <meta charset="utf-8">
+        <style>body {text-align: center;}</style>     
+    </head>
+    <body>
+        <input type="text" id="pole">
+        <input type="submit" value="Sprawdz" onclick="sprawdz()">
+        <div id="wynik"></div>
+        <script type="text/javascript">
+            function sprawdz()
+            {
+                let liczba = document.getElementById("pole").value;
+                if (liczba>0) document.getElementById("wynik").innerHTML='dodatnia';
+                else if (liczba<0) document.getElementById("wynik").innerHTML='ujemna';
+                else if (liczba==0) document.getElementById("wynik").innerHTML='zero';
+                else document.getElementById("wynik").innerHTML='to nie liczba';
+                if (liczba=="") document.getElementById("wynik").innerHTML='brak';
+            }
+        </script>
+    </body>
+</html>
